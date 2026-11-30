@@ -1,1396 +1,501 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="artifact-type" content="tool">
-  <meta name="design-style" content="terracotta">
-  <title>Giáo Dục Địa Phương Thừa Thiên Huế (Lớp 10, 11, 12) — Cổng Học Tập &amp; Đố Vui Cố Đô</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giáo Dục Địa Phương Huế — Lớp 11 | Tổng Hợp Chủ Đề &amp; Bài Học</title>
   <style>
     :root {
-      color-scheme: light;
-
-      /* Page and surfaces (Terracotta warm plaster base adapted for Cố Đô) */
-      --background: #f9f3eb;
-      --surface-container-low: #f3e9dc;
-      --surface-container: #ede0d0;
-      --surface-container-high: #e4d4c0;
-
-      /* Ink */
-      --on-surface: #261b15;
-      --on-surface-variant: #57483f;
-
-      /* Borders */
-      --outline: #9e8a78;
-      --outline-variant: #dfd0be;
-
-      /* Imperial Hue Accents: Son thắm Cố đô & Vàng Hoàng gia & Ngọc bích */
-      --primary: #a3262a;
-      --on-primary: #ffffff;
-      --primary-container: #fae9e4;
-      --on-primary-container: #6e1518;
-      --secondary: #9c6c19;
-      --secondary-container: #f8efd9;
-      --on-secondary-container: #634209;
-      --tertiary: #1d6356;
-      --tertiary-container: #e1efe9;
-      --on-tertiary-container: #13473d;
-      --error: #b82929;
-      --on-error: #ffffff;
-
-      /* Semantic */
-      --positive: #1d6356;
-      --positive-container: #e1efe9;
-      --warning: #9c6c19;
-      --warning-container: #f8efd9;
-      --focus: #a3262a;
-
-      /* Data series & SVG art palette tokens */
-      --data-1: #a3262a;
-      --data-2: #1d6356;
-      --data-3: #b5893e;
-      --data-4: #7a3e2e;
-      --data-context: #a39384;
-      --sky-top: #f2dfd3;
-      --sky-mid: #f7ece1;
-      --river-blue: #2f6e78;
-      --river-light: #6ea3a6;
-      --gold-bright: #d9a441;
-      --gold-soft: #ebd096;
-      --roof-tile: #7a2323;
-      --stone-warm: #d4c2ae;
-
-      /* Fonts */
-      --font-headline: 'Cormorant Garamond', Georgia, serif;
-      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --font-label: 'Plus Jakarta Sans', system-ui, sans-serif;
-
-      /* Type scale (Tool / Dashboard compact ratio with Cormorant boost) */
-      --display-size: clamp(2rem, 1.4rem + 2.2vw, 3rem);
-      --headline-size: clamp(1.375rem, 1.15rem + 0.8vw, 1.85rem);
-      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
-      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
-      --label-size: 0.75rem;
-
-      /* Shape */
-      --rounded: 0.375rem;
-      --rounded-lg: 0.75rem;
-      --rounded-arch: 28px 28px 6px 6px;
-      --rounded-full: 9999px;
-
-      /* Style effects */
-      --soft-shadow: 0 4px 18px rgb(38 27 21 / 0.05);
-      --soft-shadow-raised: 0 10px 28px rgb(38 27 21 / 0.1);
-      --warm-hairline: 1px solid var(--outline-variant);
-      --featured-border: #c98a6b;
-      --emerald-border: #b5d6c9;
-      --gold-border: #d9be8b;
-      --brass-gradient: linear-gradient(90deg, #d8c3b0, #b5893e, #d8c3b0);
-      --royal-banner-gradient: linear-gradient(135deg, var(--primary-container) 0%, var(--secondary-container) 100%);
-
-      /* Spacing scale (4pt base) */
-      --space-xs: 0.25rem;
-      --space-sm: 0.5rem;
-      --space-md: 1rem;
-      --space-lg: 1.5rem;
-      --space-xl: 2.5rem;
-      --space-2xl: 4rem;
-
-      /* Motion */
-      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-      --dur-micro: 120ms;
-      --dur-short: 220ms;
-      --dur-long: 420ms;
+      --bg-page: #f6f4ef;
+      --bg-card: #ffffff;
+      --bg-soft: #faf8f4;
+      --primary: #3b2868;
+      --primary-light: #efeaf8;
+      --accent: #9e6b2b;
+      --accent-soft: #fbf3e6;
+      --text-main: #1f242d;
+      --text-muted: #5c6573;
+      --border: #e5dfd3;
+      --shadow: 0 10px 28px rgba(31, 36, 45, 0.06);
+      --radius: 14px;
     }
 
-    /* Base reset */
-    *, *::before, *::after { box-sizing: border-box; }
-    html, body {
-      overflow-x: clip;
+    * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      background-color: var(--background);
-      color: var(--on-surface);
-      font-family: var(--font-body);
-      font-size: var(--body-size);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    header { position: static !important; }
-    button, input, select, textarea { font-family: inherit; }
-
-    /* Focus rings */
-    :focus-visible {
-      outline: 2.5px solid var(--focus);
-      outline-offset: 2px;
     }
 
-    /* Page container */
-    .page-shell {
-      max-width: 1240px;
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding-bottom: 56px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2d1d54 0%, #4b3382 60%, #7d5324 100%);
+      color: #ffffff;
+      padding: 44px 20px 40px;
+      text-align: center;
+      box-shadow: 0 6px 24px rgba(45, 29, 84, 0.18);
+    }
+
+    .header-inner {
+      max-width: 960px;
       margin: 0 auto;
-      padding: var(--space-lg);
-      display: grid;
-      gap: var(--space-lg);
     }
-    .page-shell * { min-width: 0; }
 
-    /* Masthead / Hero Header */
-    .imperial-header {
-      background: var(--surface-container-low);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-lg) var(--space-xl);
-      box-shadow: var(--soft-shadow);
-      position: relative;
-      overflow: hidden;
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
     }
-    .imperial-header::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--primary), var(--gold-bright), var(--tertiary), var(--gold-bright), var(--primary));
+
+    header h1 {
+      font-size: clamp(1.65rem, 3.6vw, 2.5rem);
+      font-weight: 700;
+      margin-bottom: 10px;
     }
-    .header-top-row {
+
+    header p {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 720px;
+      margin: 0 auto 24px;
+    }
+
+    .controls {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-md);
-      margin-bottom: var(--space-md);
-    }
-    .kicker-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-xs);
-      font-family: var(--font-label);
-      font-size: var(--label-size);
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--on-secondary-container);
-      background: var(--secondary-container);
-      border: 1px solid var(--gold-border);
-      padding: var(--space-xs) var(--space-md);
-      border-radius: var(--rounded-full);
-    }
-    .header-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: var(--space-sm);
-    }
-    .title {
-      font-family: var(--font-headline);
-      font-weight: 700;
-      font-size: var(--display-size);
-      line-height: 1.08;
-      letter-spacing: -0.01em;
-      margin: 0 0 var(--space-sm);
-      color: var(--on-surface);
-    }
-    .title em {
-      font-style: italic;
-      color: var(--primary);
-    }
-    .subtitle {
-      margin: 0;
-      color: var(--on-surface-variant);
-      max-width: 72ch;
-      font-size: var(--body-size);
-    }
-
-    /* Brass diamond divider */
-    .ornament-rule {
-      display: flex;
-      align-items: center;
-      gap: var(--space-sm);
-      margin-block: var(--space-md);
-      color: var(--secondary);
-      font-family: var(--font-label);
-      font-size: var(--label-size);
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-    .ornament-rule::before,
-    .ornament-rule::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--brass-gradient);
-    }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
+      gap: 12px;
       justify-content: center;
-      gap: var(--space-xs);
-      min-height: 44px;
-      padding: var(--space-sm) var(--space-lg);
-      border-radius: var(--rounded-full);
-      font-weight: 600;
-      font-size: var(--body-size);
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: background-color var(--dur-short) var(--ease-out),
-                  transform var(--dur-micro) var(--ease-out),
-                  box-shadow var(--dur-short) var(--ease-out);
-      text-decoration: none;
-    }
-    .btn:active { transform: translateY(1px); }
-    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-    .btn-primary {
-      background: var(--primary);
-      color: var(--on-primary);
-      box-shadow: var(--soft-shadow);
-    }
-    .btn-primary:hover:not(:disabled) {
-      background: var(--on-primary-container);
-      box-shadow: var(--soft-shadow-raised);
-    }
-    .btn-secondary {
-      background: var(--background);
-      color: var(--on-surface);
-      border-color: var(--outline);
-    }
-    .btn-secondary:hover:not(:disabled) {
-      background: var(--surface-container);
-    }
-    .btn-emerald {
-      background: var(--tertiary);
-      color: var(--on-primary);
-    }
-    .btn-emerald:hover:not(:disabled) {
-      background: var(--on-tertiary-container);
-    }
-    .btn-music-on {
-      background: var(--tertiary-container);
-      color: var(--on-tertiary-container);
-      border-color: var(--emerald-border);
-    }
-    .btn-sm {
-      min-height: 38px;
-      padding: var(--space-xs) var(--space-md);
-      font-size: 0.875rem;
-    }
-
-    /* Top KPI & Imperial Title Bar (Arch Cards) */
-    .stats-row {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: var(--space-md);
-    }
-    .arch-card {
-      background: var(--surface-container-low);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-arch);
-      padding: var(--space-lg) var(--space-md) var(--space-md);
-      text-align: center;
-      box-shadow: var(--soft-shadow);
-      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
-    }
-    .arch-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--soft-shadow-raised);
-    }
-    .arch-card.is-featured {
-      background: var(--primary-container);
-      border-color: var(--featured-border);
-    }
-    .arch-label {
-      font-family: var(--font-label);
-      font-size: var(--label-size);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--on-surface-variant);
-      margin-bottom: var(--space-xs);
-    }
-    .arch-value {
-      font-family: var(--font-headline);
-      font-weight: 700;
-      font-size: clamp(1.5rem, 1.2rem + 1vw, 2.15rem);
-      line-height: 1.15;
-      color: var(--on-surface);
-      font-variant-numeric: lining-nums tabular-nums;
-    }
-    .arch-card.is-featured .arch-value {
-      color: var(--primary);
-    }
-    .arch-sub {
-      margin-top: var(--space-xs);
-      font-size: 0.8125rem;
-      font-weight: 600;
-      color: var(--tertiary);
-    }
-
-    /* Royal Rank Ladder Banner */
-    .rank-ladder-panel {
-      background: var(--surface-container-low);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-md) var(--space-lg);
-    }
-    .rank-ladder-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-sm);
-      margin-bottom: var(--space-sm);
-    }
-    .rank-steps {
-      display: grid;
-      grid-template-columns: repeat(7, minmax(0, 1fr));
-      gap: var(--space-xs);
-    }
-    .rank-step {
-      padding: var(--space-xs) var(--space-sm);
-      border-radius: var(--rounded);
-      border: 1px solid var(--outline-variant);
-      background: var(--background);
-      text-align: center;
-      font-size: 0.75rem;
-      color: var(--on-surface-variant);
-    }
-    .rank-step strong {
-      display: block;
-      font-family: var(--font-headline);
-      font-size: 0.95rem;
-      color: var(--on-surface);
-    }
-    .rank-step.is-unlocked {
-      background: var(--secondary-container);
-      border-color: var(--gold-border);
-      color: var(--on-secondary-container);
-    }
-    .rank-step.is-current {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: var(--on-primary);
-      box-shadow: var(--soft-shadow);
-    }
-    .rank-step.is-current strong {
-      color: var(--on-primary);
-    }
-
-    /* Grade Selector & Main Split Workspace */
-    .grade-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-md);
-      background: var(--surface-container);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-sm) var(--space-md);
-    }
-    .grade-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-sm);
-    }
-    .grade-tab {
-      min-height: 44px;
-      padding: var(--space-xs) var(--space-lg);
-      border-radius: var(--rounded-full);
-      border: 1px solid var(--outline-variant);
-      background: var(--background);
-      color: var(--on-surface);
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-xs);
-      transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
-    }
-    .grade-tab:hover {
-      background: var(--primary-container);
-    }
-    .grade-tab.is-active {
-      background: var(--primary);
-      color: var(--on-primary);
-      border-color: var(--primary);
+      max-width: 760px;
+      margin: 0 auto;
     }
 
     .search-box {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      min-width: 240px;
-    }
-    .search-box label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--on-surface-variant);
-    }
-    .search-box input {
-      height: 40px;
-      padding: 0 var(--space-md);
-      border-radius: var(--rounded);
-      border: 1px solid var(--outline);
-      background: var(--background);
-      color: var(--on-surface);
-      font-size: 0.9rem;
+      flex: 1 1 320px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: none;
+      font-size: 0.98rem;
+      color: var(--text-main);
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      outline: none;
     }
 
-    /* Main 2-column Workspace: Left Curriculum Nav, Right Active Lesson + Quiz */
-    .workspace-grid {
-      display: grid;
-      grid-template-columns: 330px minmax(0, 1fr);
-      gap: var(--space-lg);
-      align-items: start;
+    .btn {
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
     }
 
-    /* Left Sidebar: Topic List */
-    .topic-sidebar {
-      background: var(--surface-container-low);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-md);
-      display: grid;
-      gap: var(--space-sm);
-      box-shadow: var(--soft-shadow);
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.26);
     }
-    .sidebar-heading {
-      font-family: var(--font-headline);
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin: 0;
-      padding-bottom: var(--space-xs);
-      border-bottom: var(--warm-hairline);
+
+    .container {
+      max-width: 960px;
+      margin: 28px auto 0;
+      padding: 0 20px;
+    }
+
+    .notice-banner {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+      font-size: 0.94rem;
+      color: #4a3519;
+    }
+
+    .topic-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      overflow: hidden;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .topic-card:hover {
+      box-shadow: 0 14px 32px rgba(31, 36, 45, 0.09);
+    }
+
+    .topic-header {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 20px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-    }
-    .topic-list {
-      display: grid;
-      gap: var(--space-sm);
-    }
-    .topic-btn {
-      width: 100%;
+      gap: 16px;
       text-align: left;
-      background: var(--background);
-      border: 1px solid var(--outline-variant);
-      border-radius: var(--rounded);
-      padding: var(--space-sm) var(--space-md);
       cursor: pointer;
+      color: var(--text-main);
+    }
+
+    .topic-header:hover {
+      background: var(--bg-soft);
+    }
+
+    .topic-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .topic-num {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
       display: grid;
-      gap: 4px;
-      transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+      place-items: center;
+      font-size: 0.95rem;
     }
-    .topic-btn:hover {
-      background: var(--primary-container);
-      border-color: var(--featured-border);
+
+    .topic-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary);
     }
-    .topic-btn.is-active {
-      background: var(--primary-container);
-      border-color: var(--primary);
-      box-shadow: inset 4px 0 0 var(--primary);
-    }
+
     .topic-meta {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: var(--space-xs);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--secondary);
-    }
-    .topic-title {
-      font-weight: 700;
-      font-size: 0.9375rem;
-      color: var(--on-surface);
-      line-height: 1.35;
-    }
-    .topic-status {
-      font-size: 0.75rem;
-      color: var(--tertiary);
-      font-weight: 600;
-    }
-
-    /* Right Panel: Lesson & Quiz */
-    .main-panel {
-      background: var(--surface-container-low);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-lg);
-      box-shadow: var(--soft-shadow);
-      display: grid;
-      gap: var(--space-lg);
-    }
-    .lesson-hero {
-      display: grid;
-      gap: var(--space-sm);
-      border-bottom: var(--warm-hairline);
-      padding-bottom: var(--space-md);
-    }
-    .lesson-badges {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: var(--space-sm);
-    }
-    .badge-emerald {
-      background: var(--tertiary-container);
-      color: var(--on-tertiary-container);
-      border: 1px solid var(--emerald-border);
-      padding: 3px 12px;
-      border-radius: var(--rounded-full);
-      font-family: var(--font-label);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    .badge-crimson {
-      background: var(--primary-container);
-      color: var(--on-primary-container);
-      border: 1px solid var(--featured-border);
-      padding: 3px 12px;
-      border-radius: var(--rounded-full);
-      font-family: var(--font-label);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    .lesson-title {
-      font-family: var(--font-headline);
-      font-size: var(--headline-size);
-      font-weight: 700;
-      line-height: 1.15;
-      margin: 0;
-      color: var(--on-surface);
-    }
-    .lesson-sub {
-      margin: 0;
-      color: var(--on-surface-variant);
-    }
-
-    /* Mode Switcher inside Lesson: (1) Kiến thức trọng tâm vs (2) Thử thách Đố vui */
-    .mode-switcher {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-sm);
-      background: var(--surface-container);
-      padding: var(--space-xs);
-      border-radius: var(--rounded-full);
-      width: fit-content;
-    }
-    .mode-btn {
-      min-height: 44px;
-      padding: var(--space-xs) var(--space-lg);
-      border-radius: var(--rounded-full);
-      border: none;
-      background: transparent;
-      color: var(--on-surface-variant);
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-xs);
-      transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
-    }
-    .mode-btn.is-active {
-      background: var(--primary);
-      color: var(--on-primary);
-      box-shadow: var(--soft-shadow);
-    }
-
-    /* Part 1: Structured Knowledge Summary */
-    .knowledge-section {
-      display: grid;
-      gap: var(--space-md);
-    }
-    .knowledge-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-      gap: var(--space-md);
-    }
-    .knowledge-card {
-      background: var(--background);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-md) var(--space-lg);
-      display: grid;
-      gap: var(--space-xs);
-      align-content: start;
-    }
-    .knowledge-card.is-highlight {
-      background: var(--primary-container);
-      border-color: var(--featured-border);
-    }
-    .knowledge-card h3 {
-      margin: 0;
-      font-family: var(--font-headline);
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      gap: var(--space-xs);
-    }
-    .knowledge-card ul {
-      margin: var(--space-xs) 0 0;
-      padding-left: 1.15rem;
-      display: grid;
-      gap: 6px;
-    }
-    .knowledge-card li {
-      color: var(--on-surface);
-      font-size: 0.9375rem;
-    }
-    .keyword-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: var(--space-xs);
-    }
-    .keyword-chip {
-      background: var(--surface-container);
-      color: var(--on-surface);
-      border: 1px solid var(--outline-variant);
-      border-radius: var(--rounded-full);
-      padding: 3px 10px;
-      font-size: 0.78rem;
-      font-weight: 600;
-    }
-    .memory-table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--background);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      overflow: hidden;
-    }
-    .memory-table th {
-      background: var(--surface-container);
-      text-align: left;
-      padding: var(--space-sm) var(--space-md);
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--on-surface-variant);
-      border-bottom: var(--warm-hairline);
-    }
-    .memory-table td {
-      padding: var(--space-sm) var(--space-md);
-      border-bottom: var(--warm-hairline);
-      font-size: 0.92rem;
-      vertical-align: top;
-    }
-    .memory-table tr:last-child td { border-bottom: none; }
-
-    .cta-quiz-bar {
-      background: var(--royal-banner-gradient);
-      border: 1px solid var(--gold-border);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-md) var(--space-lg);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-md);
-    }
-
-    /* Part 2: Quiz Arena */
-    .quiz-arena {
-      display: grid;
-      gap: var(--space-md);
-    }
-    .quiz-hud {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: var(--space-sm);
-      background: var(--background);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-sm) var(--space-md);
-      align-items: center;
-    }
-    .hud-item {
-      display: flex;
-      flex-direction: column;
-    }
-    .hud-label {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--on-surface-variant);
-    }
-    .hud-val {
-      font-family: var(--font-headline);
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--on-surface);
-      font-variant-numeric: tabular-nums;
-    }
-    .timer-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 6px 14px;
-      border-radius: var(--rounded-full);
-      background: var(--tertiary-container);
-      color: var(--on-tertiary-container);
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
-    .timer-pill.is-urgent {
-      background: var(--primary);
-      color: var(--on-primary);
-    }
-    .timer-track {
-      height: 8px;
-      width: 100%;
-      background: var(--surface-container-high);
-      border-radius: var(--rounded-full);
-      overflow: hidden;
-    }
-    .timer-fill {
-      height: 100%;
-      background: linear-gradient(90deg, var(--tertiary), var(--gold-bright), var(--primary));
-      transition: width 0.25s linear;
-    }
-
-    .question-stage {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
-      gap: var(--space-lg);
-      background: var(--background);
-      border: var(--warm-hairline);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-lg);
-      align-items: start;
-    }
-    .illustration-frame {
-      background: var(--surface-container-low);
-      border: 1px solid var(--gold-border);
-      border-radius: var(--rounded-arch);
-      padding: var(--space-sm);
-      box-shadow: var(--soft-shadow);
-      display: grid;
-      gap: var(--space-xs);
-    }
-    .illustration-box {
-      width: 100%;
-      min-height: 220px;
-      aspect-ratio: 16 / 10;
-      border-radius: 20px 20px 4px 4px;
-      overflow: hidden;
-      background: var(--sky-mid);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .illustration-box svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-    .illustration-caption {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--secondary);
-      text-align: center;
-      padding-bottom: 4px;
-    }
-
-    .question-body {
-      display: grid;
-      gap: var(--space-md);
-    }
-    .question-text {
-      font-family: var(--font-headline);
-      font-size: 1.45rem;
-      font-weight: 700;
-      line-height: 1.25;
-      margin: 0;
-      color: var(--on-surface);
-    }
-    .options-grid {
-      display: grid;
-      gap: var(--space-sm);
-    }
-    .option-btn {
-      width: 100%;
-      min-height: 48px;
-      text-align: left;
-      padding: var(--space-sm) var(--space-md);
-      border-radius: var(--rounded);
-      border: 1px solid var(--outline-variant);
-      background: var(--surface-container-low);
-      color: var(--on-surface);
-      font-size: 0.95rem;
-      font-weight: 500;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: var(--space-sm);
-      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
-    }
-    .option-btn:hover:not(:disabled) {
-      background: var(--primary-container);
-      border-color: var(--featured-border);
-    }
-    .option-letter {
-      width: 28px;
-      height: 28px;
-      border-radius: var(--rounded-full);
-      background: var(--surface-container-high);
-      color: var(--on-surface);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.8rem;
+      gap: 10px;
       flex-shrink: 0;
     }
-    .option-btn.is-correct {
-      background: var(--tertiary-container);
-      border-color: var(--tertiary);
-      color: var(--on-tertiary-container);
-      font-weight: 700;
-    }
-    .option-btn.is-correct .option-letter {
-      background: var(--tertiary);
-      color: var(--on-primary);
-    }
-    .option-btn.is-wrong {
-      background: var(--primary-container);
-      border-color: var(--error);
-      color: var(--error);
-    }
-    .option-btn.is-wrong .option-letter {
-      background: var(--error);
-      color: var(--on-error);
+
+    .pill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
     }
 
-    .feedback-box {
-      border-radius: var(--rounded);
-      padding: var(--space-md);
-      display: grid;
-      gap: var(--space-xs);
-      border-left: 4px solid var(--tertiary);
-      background: var(--tertiary-container);
-      color: var(--on-tertiary-container);
-    }
-    .feedback-box.is-error {
-      border-left-color: var(--error);
-      background: var(--primary-container);
-      color: var(--on-primary-container);
-    }
-    .feedback-actions {
-      display: flex;
-      justify-content: flex-end;
-      margin-top: var(--space-xs);
+    .chevron {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      transition: transform 0.22s ease;
     }
 
-    /* Quiz Summary / Result Celebration */
-    .result-card {
-      background: var(--background);
-      border: 2px solid var(--gold-border);
-      border-radius: var(--rounded-lg);
-      padding: var(--space-xl);
-      text-align: center;
-      display: grid;
-      gap: var(--space-md);
-      justify-items: center;
-    }
-    .result-score {
-      font-family: var(--font-headline);
-      font-size: clamp(2.5rem, 2rem + 2vw, 3.75rem);
-      font-weight: 700;
-      color: var(--primary);
-      line-height: 1;
-    }
-    .result-title-badge {
-      padding: var(--space-xs) var(--space-lg);
-      border-radius: var(--rounded-full);
-      background: var(--secondary-container);
-      border: 1px solid var(--gold-border);
-      color: var(--on-secondary-container);
-      font-weight: 700;
+    .topic-card.open .chevron {
+      transform: rotate(180deg);
     }
 
-    /* Fireworks Canvas Overlay */
-    #fireworks-canvas {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 999;
+    .topic-body {
       display: none;
+      padding: 0 24px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-soft);
     }
 
-    .footer-note {
-      border-top: var(--warm-hairline);
-      padding-top: var(--space-md);
-      font-size: 0.85rem;
-      color: var(--on-surface-variant);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: var(--space-sm);
+    .topic-card.open .topic-body {
+      display: block;
     }
 
-    /* Responsive Breakpoints */
-    @media (max-width: 960px) {
-      .workspace-grid {
-        grid-template-columns: 1fr;
-      }
-      .question-stage {
-        grid-template-columns: 1fr;
-      }
-      .rank-steps {
-        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
-      }
+    .lesson-list {
+      list-style: none;
+      margin-top: 16px;
+      display: grid;
+      gap: 12px;
     }
+
+    .lesson-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .lesson-name {
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .lesson-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      border: 1px dashed var(--border);
+      color: var(--text-muted);
+    }
+
+    footer {
+      max-width: 960px;
+      margin: 36px auto 0;
+      padding: 0 20px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
     @media (max-width: 640px) {
-      .page-shell {
-        padding: var(--space-sm);
+      .topic-header {
+        padding: 16px 18px;
       }
-      .imperial-header {
-        padding: var(--space-md);
+      .topic-body {
+        padding: 0 18px 18px;
       }
-      .stats-row {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .quiz-hud {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
+      .pill {
+        display: none;
       }
     }
   </style>
 </head>
 <body>
-  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
-
-  <div class="page-shell">
-    <!-- HEADER -->
-    <header class="imperial-header">
-      <div class="header-top-row">
-        <span class="kicker-badge">
-          <i data-lucide="crown" aria-hidden="true"></i>
-          Khung Chương Trình GDĐP THPT Thừa Thiên Huế • QĐ 1100/QĐ-UBND
-        </span>
-        <div class="header-controls">
-          <button type="button" id="btn-music-toggle" class="btn btn-secondary btn-sm" onclick="toggleMusic()" aria-pressed="false">
-            <i data-lucide="music" aria-hidden="true"></i>
-            <span id="music-label">Nhạc Ngũ Cung Huế: Tắt</span>
-          </button>
-          <button type="button" id="btn-reset-progress" class="btn btn-secondary btn-sm" onclick="handleResetProgress(this)">
-            <i data-lucide="rotate-ccw" aria-hidden="true"></i>
-            <span>Đặt lại tiến độ</span>
-          </button>
-        </div>
+  <header>
+    <div class="header-inner">
+      <div class="badge">CHƯƠNG TRÌNH GIÁO DỤC ĐỊA PHƯƠNG LỚP 11 • HUẾ</div>
+      <h1>Tổng Hợp Chủ Đề &amp; Bài Học</h1>
+      <p>Khung cấu trúc chủ đề và các bài học tích hợp để bạn dễ dàng tra cứu, chỉnh sửa hoặc gắn nội dung chi tiết từ tài liệu của bạn.</p>
+      <div class="controls">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-box"
+          placeholder="Tìm kiếm chủ đề hoặc tên bài học (ví dụ: danh nhân, văn học, âm nhạc, kinh tế)..."
+          aria-label="Tìm kiếm chủ đề hoặc bài học"
+        />
+        <button type="button" class="btn" id="expandAllBtn">Mở tất cả</button>
+        <button type="button" class="btn" id="collapseAllBtn">Thu gọn tất cả</button>
       </div>
+    </div>
+  </header>
 
-      <h1 class="title">Hành Trình Khám Phá <em>Cố Đô Huế</em> — THPT Lớp 10, 11 &amp; 12</h1>
-      <p class="subtitle">
-        Hệ thống học tập và thử thách đố vui tương tác môn Giáo dục địa phương tỉnh Thừa Thiên Huế.
-        Ghi nhớ kiến thức trọng tâm qua từng bài học và chủ đề, chinh phục bộ câu hỏi trắc nghiệm minh họa để thăng hạng danh hiệu khoa bảng Cố đô.
-      </p>
+  <main class="container">
+    <div class="notice-banner">
+      <strong>Lưu ý:</strong> Vì hai file gốc chưa có trong cuộc trò chuyện này, trang HTML đang dùng bộ dữ liệu chủ đề và bài học khung để bạn chạy ngay. Bạn có thể dán nội dung hai file hoặc danh sách bài học thực tế để mình cập nhật chính xác vào <code>CURRICULUM_DATA</code>.
+    </div>
 
-      <div class="ornament-rule">◆ Hoàng Thành • Hương Giang • Văn Hiến Ngàn Năm ◆</div>
+    <div id="topicsContainer"></div>
 
-      <!-- 4 Arch Metric Cards -->
-      <div class="stats-row">
-        <div class="arch-card is-featured">
-          <div class="arch-label">Danh Hiệu Cố Đô</div>
-          <div class="arch-value" id="stat-rank">Đồng Ấu</div>
-          <div class="arch-sub" id="stat-rank-next">Cần 20đ lên Tú Tài</div>
-        </div>
-        <div class="arch-card">
-          <div class="arch-label">Tổng Điểm Khoa Bảng</div>
-          <div class="arch-value" id="stat-score">0</div>
-          <div class="arch-sub" id="stat-accuracy">Tích lũy từ các thử thách</div>
-        </div>
-        <div class="arch-card">
-          <div class="arch-label">Chủ Đề Đã Chinh Phục</div>
-          <div class="arch-value" id="stat-completed">0 / 13</div>
-          <div class="arch-sub">Bao phủ Lớp 10, 11, 12</div>
-        </div>
-        <div class="arch-card">
-          <div class="arch-label">Ngân Hàng Thử Thách</div>
-          <div class="arch-value" id="stat-question-bank">290 Câu</div>
-          <div class="arch-sub" id="stat-question-sub">10 câu/lượt • 20 giây/câu</div>
-        </div>
-      </div>
-    </header>
+    <div id="emptyState" class="empty-state">
+      Không tìm thấy chủ đề hoặc bài học nào khớp với từ khóa của bạn.
+    </div>
+  </main>
 
-    <!-- RANK PROGRESSION -->
-    <section class="rank-ladder-panel" aria-label="Hệ thống phong danh hiệu Cố đô">
-      <div class="rank-ladder-head">
-        <strong>Hệ thống phong danh hiệu Khoa Bảng Cố Đô</strong>
-        <span id="rank-progress-text" style="font-size: 0.85rem; color: var(--on-surface-variant);">Hoàn thành bài đố vui đạt ≥ 6/10 câu để mở khóa huy hiệu chủ đề</span>
-      </div>
-      <div class="rank-steps" id="rank-steps-container"></div>
-    </section>
+  <footer>
+    Cấu trúc dữ liệu tách rời (<code>CURRICULUM_DATA</code>) bên trong file HTML giúp bạn dễ cập nhật hoặc nối với file JSON/JS riêng.
+  </footer>
 
-    <!-- GRADE FILTER BAR -->
-    <section class="grade-bar" aria-label="Chọn khối lớp và tìm kiếm chủ đề">
-      <div class="grade-tabs" role="tablist" aria-label="Khối lớp THPT">
-        <button type="button" class="grade-tab is-active" id="tab-grade-10" onclick="selectGrade(10)">
-          <i data-lucide="book-open" aria-hidden="true"></i>
-          Khối Lớp 10 (5 Chủ đề)
-        </button>
-        <button type="button" class="grade-tab" id="tab-grade-11" onclick="selectGrade(11)">
-          <i data-lucide="award" aria-hidden="true"></i>
-          Khối Lớp 11 (4 Chủ đề)
-        </button>
-        <button type="button" class="grade-tab" id="tab-grade-12" onclick="selectGrade(12)">
-          <i data-lucide="landmark" aria-hidden="true"></i>
-          Khối Lớp 12 (4 Chủ đề)
-        </button>
-      </div>
-      <div class="search-box">
-        <label for="topic-search">Tìm nhanh bài học / từ khóa</label>
-        <input type="search" id="topic-search" placeholder="Ví dụ: Sông Hương, Ca Huế, Nhà rường..." oninput="filterTopics(this.value)">
-      </div>
-    </section>
-
-    <!-- MAIN WORKSPACE -->
-    <main class="workspace-grid">
-      <!-- LEFT SIDEBAR -->
-      <aside class="topic-sidebar" aria-label="Danh mục chủ đề bài học">
-        <h2 class="sidebar-heading">
-          <span id="sidebar-grade-title">Chương trình Lớp 10</span>
-          <span class="badge-emerald" id="sidebar-count-badge">5 chủ đề</span>
-        </h2>
-        <div class="topic-list" id="topic-list"></div>
-      </aside>
-
-      <!-- RIGHT CONTENT PANEL -->
-      <section class="main-panel" aria-live="polite">
-        <div class="lesson-hero">
-          <div class="lesson-badges">
-            <span class="badge-crimson" id="lesson-grade-badge">Lớp 10 • Lịch sử – Văn hoá</span>
-            <span class="badge-emerald" id="lesson-duration-badge">Thời lượng: 4–6 tiết</span>
-          </div>
-          <h2 class="lesson-title" id="lesson-title">Đang tải bài học…</h2>
-          <p class="lesson-sub" id="lesson-subtitle"></p>
-
-          <div class="mode-switcher" role="tablist" aria-label="Chế độ học và đố vui">
-            <button type="button" class="mode-btn is-active" id="mode-study-btn" onclick="switchMode('study')">
-              <i data-lucide="scroll-text" aria-hidden="true"></i>
-              1. Kiến thức trọng tâm
-            </button>
-            <button type="button" class="mode-btn" id="mode-quiz-btn" onclick="switchMode('quiz')">
-              <i data-lucide="sparkles" aria-hidden="true"></i>
-              2. Thử thách Đố vui (10 câu)
-            </button>
-          </div>
-        </div>
-
-        <!-- VIEW 1: STUDY SUMMARY -->
-        <div id="view-study" class="knowledge-section"></div>
-
-        <!-- VIEW 2: QUIZ ARENA -->
-        <div id="view-quiz" class="quiz-arena" style="display: none;"></div>
-      </section>
-    </main>
-
-    <footer class="footer-note">
-      <span>Nguồn tư liệu: Khung chương trình GDĐP tỉnh Thừa Thiên Huế (QĐ 1100/QĐ-UBND ngày 06/05/2022), Tài liệu GDĐP Lớp 10, 11, 12 Sở GD&amp;ĐT Thừa Thiên Huế.</span>
-      <span>Ứng dụng học tập tương tác đa nền tảng • Âm nhạc tổng hợp bằng Web Audio API (Ngũ cung Huế).</span>
-    </footer>
-  </div>
-
-  <api-shim></api-shim>
   <script>
-    // =========================================================================
-    // 1. HỆ THỐNG DANH HIỆU CỐ ĐÔ (7 CẤP KHOA BẢNG)
-    // =========================================================================
-    const RANKS = [
-      { id: `dong_au`, title: `Đồng Ấu`, min: 0, desc: `Khởi đầu tìm hiểu văn hiến Cố đô` },
-      { id: `tu_tai`, title: `Tú Tài`, min: 20, desc: `Vững kiến thức nền tảng xứ Huế` },
-      { id: `cu_nhan`, title: `Cử Nhân`, min: 45, desc: `Am hiểu di sản, danh thắng & văn học` },
-      { id: `tien_si`, title: `Tiến Sĩ`, min: 75, desc: `Tinh thông lịch sử, nghệ thuật cung đình` },
-      { id: `tham_hoa`, title: `Thám Hoa`, min: 100, desc: `Xuất sắc qua nhiều kỳ thử thách` },
-      { id: `bang_nhan`, title: `Bảng Nhãn`, min: 120, desc: `Đỉnh cao tri thức GDĐP 3 khối lớp` },
-      { id: `trang_nguyen`, title: `Trạng Nguyên`, min: 140, desc: `Bậc thầy tri thức di sản Cố đô Huế` }
+    // Dữ liệu chủ đề và bài học — chỉnh sửa hoặc thay thế trực tiếp mảng này
+    const CURRICULUM_DATA = [
+      {
+        id: "chu-de-1",
+        number: "01",
+        title: "Danh nhân Thừa Thiên Huế",
+        lessons: [
+          {
+            name: "Bài 1: Chân dung một số danh nhân chính trị và quân sự Thừa Thiên Huế",
+            summary: "Tìm hiểu thân thế, sự nghiệp và đóng góp của các danh nhân tiêu biểu qua các thời kỳ lịch sử."
+          },
+          {
+            name: "Bài 2: Hoạt động tri ân và phát huy giá trị di sản danh nhân tại địa phương",
+            summary: "Liên hệ thực tiễn bảo tồn khu lưu niệm, tên đường, trường học và các hoạt động giáo dục truyền thống."
+          }
+        ]
+      },
+      {
+        id: "chu-de-2",
+        number: "02",
+        title: "Các tác giả tiêu biểu của văn học trung đại Thừa Thiên Huế",
+        lessons: [
+          {
+            name: "Bài 1: Khái quát diện mạo văn học trung đại vùng đất Huế",
+            summary: "Nhận diện đặc trưng bối cảnh lịch sử – văn hóa và các dòng sáng tác tiêu biểu."
+          },
+          {
+            name: "Bài 2: Một số tác giả và tác phẩm tiêu biểu của văn học trung đại Huế",
+            summary: "Phân tích giá trị tư tưởng, nghệ thuật và dấu ấn địa phương trong các sáng tác tiêu biểu."
+          }
+        ]
+      },
+      {
+        id: "chu-de-3",
+        number: "03",
+        title: "Âm nhạc ở Thừa Thiên Huế",
+        lessons: [
+          {
+            name: "Bài 1: Sức hấp dẫn và sự phát triển của Ca Huế",
+            summary: "Tìm hiểu nguồn gốc, không gian diễn xướng, làn điệu và nghệ thuật biểu diễn Ca Huế."
+          },
+          {
+            name: "Bài 2: Nhã nhạc cung đình Huế và đời sống âm nhạc truyền thống",
+            summary: "Khám phá giá trị di sản âm nhạc cung đình, nhạc cụ truyền thống và công tác bảo tồn hiện nay."
+          }
+        ]
+      },
+      {
+        id: "chu-de-4",
+        number: "04",
+        title: "Kinh tế Thừa Thiên Huế – Đặc điểm và định hướng phát triển",
+        lessons: [
+          {
+            name: "Bài 1: Đặc điểm và tiềm năng kinh tế của Thừa Thiên Huế",
+            summary: "Đánh giá lợi thế về du lịch – dịch vụ, kinh tế biển – đầm phá, nông nghiệp và công nghiệp địa phương."
+          },
+          {
+            name: "Bài 2: Định hướng phát triển kinh tế gắn với bảo tồn di sản và bền vững",
+            summary: "Tìm hiểu các định hướng phát triển kinh tế xanh, đô thị di sản và cơ hội nghề nghiệp tại địa phương."
+          }
+        ]
+      },
+      {
+        id: "chu-de-5",
+        number: "05",
+        title: "Khởi nghiệp đổi mới sáng tạo ở Thừa Thiên Huế",
+        lessons: [
+          {
+            name: "Bài 1: Tư duy khởi nghiệp và hệ sinh thái đổi mới sáng tạo tại Huế",
+            summary: "Nhận diện ý tưởng khởi nghiệp gắn với tài nguyên bản địa, văn hóa, công nghệ và môi trường."
+          },
+          {
+            name: "Bài 2: Xây dựng ý tưởng dự án khởi nghiệp phù hợp với học sinh",
+            summary: "Thực hành xác định vấn đề thực tiễn, giải pháp sáng tạo và tính khả thi trong môi trường học đường."
+          }
+        ]
+      }
     ];
 
-    // =========================================================================
-    // 2. NGÂN HÀNG TRI THỨC & CÂU HỎI ĐỐ VUI (TÍCH HỢP NỘI DUNG TỪNG BÀI)
-    // =========================================================================
-    const TOPICS = [
-      // ----------------- LỚP 10 (5 CHỦ ĐỀ) -----------------
-      {
-        id: `g10_t1`,
-        grade: 10,
-        field: `Lịch sử – Văn hoá`,
-        duration: `9 tiết`,
-        title: `Chủ đề 1: Danh lam thắng cảnh và di tích lịch sử – văn hoá Huế`,
-        subtitle: `Bài 1: Sông Hương, núi Ngự • Bài 2: Đèo Hải Vân, vườn quốc gia Bạch Mã • Bài 3: Những cây cầu xứ Huế`,
-        artTheme: `huong_river`,
-        keywords: [`Tả Trạch`, `Hữu Trạch`, `Ngã ba Bằng Lãng`, `Bằng Sơn`, `Tiền án Kinh thành`, `Hải Vân Quan`, `Thiên hạ đệ nhất hùng quan`, `Bạch Mã`, `Đỗ Quyên`, `Cầu Trường Tiền`, `Cầu ngói Thanh Toàn`, `Thượng gia hạ kiều`],
-        summary: {
-          objectives: [
-            `Trình bày được đặc trưng tự nhiên, giá trị lịch sử – văn hoá của Sông Hương, núi Ngự Bình, đèo Hải Vân và Vườn quốc gia Bạch Mã.`,
-            `Mô tả được lịch sử hình thành và giá trị kiến trúc của những cây cầu tiêu biểu xứ Huế như cầu Trường Tiền, cầu Ngói Thanh Toàn.`,
-            `Đề xuất được giải pháp bảo tồn cảnh quan thiên nhiên, nguồn nước và phát huy giá trị du lịch bền vững.`
-          ],
-          corePoints: [
-            { title: `Bài 1: Sông Hương & Núi Ngự Bình`, items: [
-              `Sông Hương bắt nguồn từ dãy Trường Sơn, hợp lưu bởi hai nhánh Tả Trạch và Hữu Trạch tại ngã ba Bằng Lãng, chảy qua lòng thành phố Huế gắn với Ca Huế và lễ hội truyền thống.`,
-              `Sông Hương dài khoảng 80 km (tính từ nguồn Tả Trạch), tạo nên trục cảnh quan thơ mộng giữa đô thị.`,
-              `Núi Ngự Bình (còn gọi là Bằng Sơn) cao 105 m nằm ở bờ nam Sông Hương, dáng hình thang cân đối, được xem là bức "tiền án" phong thuỷ của Kinh thành Huế.`,
-              `Cặp danh thắng "Hương Giang – Ngự Bình" trở thành biểu tượng thi ca, nhạc họa và tâm thức người Huế.`
-            ]},
-            { title: `Bài 2: Đèo Hải Vân & VQG Bạch Mã`, items: [
-              `Đèo Hải Vân nằm trên dãy núi Bạch Mã (nhánh Trường Sơn đâm ra biển), dài khoảng 21 km, là ranh giới tự nhiên giữa Thừa Thiên Huế và thành phố Đà Nẵng.`,
-              `Trên đỉnh đèo có di tích Hải Vân Quan được xây dựng thời nhà Nguyễn (năm 1826 dưới triều Minh Mạng), mệnh danh "Thiên hạ đệ nhất hùng quan".`,
-              `VQG Bạch Mã có độ cao đỉnh 1.450 m, khí hậu ôn hòa mát mẻ, hệ sinh thái rừng nhiệt đới và á nhiệt đới phong phú với thác Đỗ Quyên, đỉnh Hải Vọng Đài.`,
-              `Hầm đường bộ Hải Vân giúp giao thông Bắc – Nam thông suốt an toàn, trong khi đường đèo trở thành cung đường du lịch cảnh quan nổi tiếng.`
-            ]},
-            { title: `Bài 3: Những cây cầu xứ Huế`, items: [
-              `Cầu Trường Tiền (Tràng Tiền) được xây dựng cuối thế kỷ XIX (hoàn thành năm 1899, triều Thành Thái) dài 402,6 m, gồm 6 vài 12 nhịp bằng thép hình vành lược uốn cong mềm mại bắc qua Sông Hương (hãng Eiffel thiết kế).`,
-              `Cầu Ngói Thanh Toàn (xã Thủy Thanh, thị xã Hương Thủy) là chiếc cầu gỗ vòm mái ngói cổ kính, xây dựng năm 1776 theo lối "thượng gia hạ kiều" (trên nhà dưới cầu), do bà Trần Thị Đạo cúng tiền xây dựng.`,
-              `Ngoài ra Huế còn có cầu Phú Xuân, cầu Bạch Hổ, cầu Dã Viên kết nối nhịp sống đô thị hiện đại và di sản.`
-            ]}
-          ],
-          table: [
-            [`Bài 1 • Sông Hương & Núi Ngự`, `Hợp lưu Tả Trạch – Hữu Trạch (Bằng Lãng); Ngự Bình (Bằng Sơn)`, `Trục cảnh quan trung tâm & tiền án phong thủy Kinh thành`],
-            [`Bài 2 • Đèo Hải Vân`, `Dãy Bạch Mã, dài ~21 km, Hải Vân Quan (1826)`, `Ranh giới Huế – Đà Nẵng, "Thiên hạ đệ nhất hùng quan"`],
-            [`Bài 2 • VQG Bạch Mã`, `Đỉnh 1.450 m, khí hậu mát mẻ, thác Đỗ Quyên`, `Đa dạng sinh học rừng núi & du lịch sinh thái`],
-            [`Bài 3 • Cầu Trường Tiền`, `Hoàn thành 1899, 6 vài 12 nhịp thép vành lược`, `Nhịp cầu biểu tượng kết nối đôi bờ Sông Hương`],
-            [`Bài 3 • Cầu Ngói Thanh Toàn`, `Xây 1776 (Hương Thủy), kiểu "thượng gia hạ kiều"`, `Di tích kiến trúc nghệ thuật dân gian độc đáo của làng quê Huế`]
-          ]
-        },
-        questions: [
-          { q: `Ngọn núi nào nằm ở bờ nam sông Hương, được triều Nguyễn chọn làm tiền án phong thuỷ cho Kinh thành Huế?`, opts: [`Núi Bạch Mã`, `Núi Ngự Bình`, `Núi Thuý Vân`, `Núi Kim Phụng`], ans: 1, cap: `Núi Ngự Bình soi bóng bên dòng Hương Giang`, exp: `Núi Ngự Bình (còn gọi là núi Bằng / Bằng Sơn) cao 105 m, dáng cân đối như bức bình phong tự nhiên che chắn phía trước Kinh thành Huế.` },
-          { q: `Vua Lê Thánh Tông đã ban tặng danh hiệu nào cho đèo Hải Vân khi đi qua đây năm 1470?`, opts: [`Nam thiên đệ nhất động`, `Thiên hạ đệ nhất hùng quan`, `Đệ nhất danh sơn`, `Sơn hà cẩm tú`], ans: 1, cap: `Di tích Hải Vân Quan trên đỉnh đèo`, exp: `Trước cảnh núi non hùng vĩ gặp biển cả, vua Lê Thánh Tông đề tặng bốn chữ "Thiên hạ đệ nhất hùng quan", sau được khắc lên cửa Hải Vân Quan thời Minh Mạng.` },
-          { q: `Cầu Trường Tiền bắc qua sông Hương có đặc điểm kết cấu nổi bật nào?`, opts: [`6 nhịp dầm thép hình vành lược (6 vài 12 nhịp)`, `4 nhịp vòm đá cổ`, `8 nhịp cầu treo dây văng`, `7 gian lợp ngói lưu ly`], ans: 0, cap: `Cầu Trường Tiền sáu vài mười hai nhịp`, exp: `Cầu Trường Tiền dài 402,6 m, gồm 6 vài 12 nhịp bằng thép hình vành lược do hãng Eiffel (Pháp) thiết kế và thi công.` },
-          { q: `Cầu Ngói Thanh Toàn (xã Thuỷ Thanh, Hương Thuỷ) được xây dựng theo kiểu kiến trúc truyền thống nào?`, opts: [`Cầu vòm đá bán nguyệt`, `Thượng gia hạ kiều (trên nhà dưới cầu)`, `Cầu phao tre ghép`, `Cầu dầm bê tông cốt thép`], ans: 1, cap: `Cầu Ngói Thanh Toàn — thượng gia hạ kiều`, exp: `Cầu Ngói Thanh Toàn có mái ngói che nắng mưa bên trên, thân cầu bằng gỗ bắc qua con hói làng Thanh Toàn bên dưới.` },
-          { q: `Ai là người có công cúng tiền xây dựng cầu Ngói Thanh Toàn vào năm 1776?`, opts: [`Bà Trần Thị Đạo`, `Công chúa Ngọc Hân`, `Thái hậu Từ Dụ`, `Bà Đoàn Thị Điểm`], ans: 0, cap: `Tưởng nhớ công đức bà Trần Thị Đạo`, exp: `Bà Trần Thị Đạo đã xuất tiền xây cầu năm 1776 giúp dân đi lại thuận tiện, là Di tích Kiến trúc Nghệ thuật cấp Quốc gia.` },
-          { q: `Độ cao đỉnh núi Bạch Mã thuộc Vườn quốc gia Bạch Mã là khoảng bao nhiêu mét?`, opts: [`850 m`, `1.450 m`, `2.100 m`, `520 m`], ans: 1, cap: `Rừng nguyên sinh VQG Bạch Mã`, exp: `Đỉnh Bạch Mã cao khoảng 1.450 m so với mực nước biển, tạo nên khí hậu ôn hoà mát mẻ quanh năm và thảm thực vật phong phú.` },
-          { q: `Sông Hương được hợp lưu trực tiếp từ hai nhánh sông chính nào ở thượng nguồn?`, opts: [`Sông Bồ và sông Ô Lâu`, `Sông Tả Trạch và sông Hữu Trạch`, `Sông Truồi và sông Nông`, `Sông An Cựu và sông Như Ý`], ans: 1, cap: `Ngã ba Bằng Lãng – nơi hợp lưu Tả Trạch và Hữu Trạch`, exp: `Hai dòng Tả Trạch và Hữu Trạch chảy từ dãy Trường Sơn gặp nhau tại ngã ba Bằng Lãng để tạo thành dòng chính Sông Hương.` },
-          { q: `Công trình giao thông hiện đại nào đã giúp rút ngắn hành trình vượt đèo Hải Vân?`, opts: [`Hầm đường bộ Hải Vân`, `Cầu vượt biển Thuận An`, `Cầu dây văng Bạch Hổ`, `Đường sắt trên cao Huế`], ans: 0, cap: `Dãy Bạch Mã – Hải Vân kết nối Huế và Đà Nẵng`, exp: `Hầm đường bộ Hải Vân xuyên núi Bạch Mã giúp giao thông Bắc – Nam an toàn và nhanh chóng.` },
-          { q: `Ngọn thác nổi tiếng nằm trong Vườn quốc gia Bạch Mã tên là gì?`, opts: [`Thác Bản Giốc`, `Thác Đỗ Quyên`, `Thác Pongour`, `Thác Dải Yếm`], ans: 1, cap: `Thác Đỗ Quyên giữa rừng Bạch Mã`, exp: `Thác Đỗ Quyên cùng đỉnh Hải Vọng Đài là những thắng cảnh tiêu biểu của Vườn quốc gia Bạch Mã.` },
-          { q: `Hành động nào của học sinh góp phần thiết thực nhất bảo tồn danh thắng sông Hương – núi Ngự?`, opts: [`Khắc tên lên bia đá di tích`, `Không xả rác, giữ gìn vệ sinh hai bên bờ sông và quảng bá văn hoá Huế`, `Khai thác cát trái phép ven bờ`, `Thả túi nilon xuống sông`], ans: 1, cap: `Chung tay giữ Huế xanh – sạch – sáng`, exp: `Giữ gìn môi trường xanh – sạch hai bên bờ sông và tham gia bảo vệ cảnh quan là hành động thiết thực của học sinh.` },
-          { q: `Cầu Trường Tiền được hoàn thành lần đầu vào năm nào và từng mang tên vua nào?`, opts: [`Năm 1899 – Cầu Thành Thái`, `Năm 1776 – Cầu Gia Long`, `Năm 1945 – Cầu Bảo Đại`, `Năm 1975 – Cầu Minh Mạng`], ans: 0, cap: `Dấu ấn lịch sử cầu Trường Tiền từ 1899`, exp: `Cầu Trường Tiền hoàn thành năm 1899 dưới triều Thành Thái và từng được gọi là cầu Thành Thái.` },
-          { q: `Điểm quan sát toàn cảnh núi non, biển cả trên đỉnh Vườn quốc gia Bạch Mã có tên là gì?`, opts: [`Vọng Cảnh`, `Hải Vọng Đài`, `Ngự Bình`, `Tam Thai`], ans: 1, cap: `Hải Vọng Đài trên đỉnh Bạch Mã`, exp: `Hải Vọng Đài nằm trên đỉnh Bạch Mã, cho tầm nhìn rộng mở bao quát núi rừng, đầm phá và biển cả.` },
-          { q: `Ý nghĩa nhân văn của việc dựng mái che trên cầu ngói Thanh Toàn là gì?`, opts: [`Giúp người đi đường tránh mưa nắng và có chỗ nghỉ chân`, `Làm pháo đài phòng thủ quân sự`, `Làm bến cảng cho tàu lớn`, `Chắn gió bão cho cả Kinh thành`], ans: 0, cap: `Nét nghĩa tình bên cầu ngói Thanh Toàn`, exp: `Kiến trúc "trên nhà dưới cầu" vừa bảo vệ kết cấu gỗ vừa là nơi dừng chân nghĩa tình của người dân.` },
-          { q: `Đèo Hải Vân là ranh giới tự nhiên giữa tỉnh Thừa Thiên Huế với địa phương nào?`, opts: [`Quảng Trị`, `Thành phố Đà Nẵng`, `Quảng Bình`, `Quảng Ngãi`], ans: 1, cap: `Đèo Hải Vân nối liền Huế và Đà Nẵng`, exp: `Đèo Hải Vân nằm trên dãy núi Bạch Mã (nhánh Trường Sơn đâm ra biển), là ranh giới tự nhiên giữa Thừa Thiên Huế và Đà Nẵng.` }
-        ]
-      },
-      {
-        id: `g10_t2`,
-        grade: 10,
-        field: `Văn học`,
-        duration: `4 tiết`,
-        title: `Chủ đề 2: Văn học dân gian Thừa Thiên Huế`,
-        subtitle: `Bài 1: Giai thoại dân gian Thừa Thiên Huế • Bài 2: Vè dân gian & Văn học các dân tộc ít người • Hò Huế`,
-        artTheme: `folk_boat`,
-        keywords: [`Giai thoại dân gian`, `Giao thoa văn học`, `Chơi chữ`, `Hát bội`, `Lê Văn Duyệt`, `Vè dân gian`, `Vè lịch sử`, `Vè sinh hoạt`, `Tà Ôi (Pa Cô)`, `Cơ Tu`, `A Lưới`, `Nam Đông`],
-        summary: {
-          objectives: [
-            `Nhận biết, hiểu được đặc điểm nội dung và nghệ thuật của giai thoại dân gian, vè dân gian và hò Huế.`,
-            `Phân tích được nghệ thuật chơi chữ, gây cười trong giai thoại tiêu biểu như "Hai anh hề Tả quân Lê Văn Duyệt", cũng như nét mộc mạc của vè Huế.`,
-            `Nhận biết được đặc trưng văn học dân gian các dân tộc ít người (Tà Ôi / Pa Cô, Cơ Tu tại A Lưới, Nam Đông) và biết sưu tầm, trân trọng di sản.`
-          ],
-          corePoints: [
-            { title: `Bài 1: Giai thoại dân gian Thừa Thiên Huế`, items: [
-              `Giai thoại dân gian là thể loại tự sự đánh dấu sự giao thoa độc đáo giữa văn học viết và văn học dân gian.`,
-              `Thường ghi lại những câu chuyện thú vị về nhân vật tài hoa, danh sĩ và nghệ thuật kinh kỳ như hò, hát bội (tuồng).`,
-              `Trong giai thoại "Hai anh hề Tả quân Lê Văn Duyệt", tiếng cười bật ra từ lối chơi chữ thông minh ("con thằng lằng": tiếng "con", tiếng "thằng" -> vừa cái vừa đực); hai nhân vật hề tạo điểm thắt nút và "cởi nút" đầy hài hước cho vở tuồng.`
-            ]},
-            { title: `Bài 2: Vè dân gian & Văn học các dân tộc ít người`, items: [
-              `Vè là thể loại văn học dân gian đặc sắc của Thừa Thiên Huế, dùng ngôn từ giản dị, mộc mạc, vần điệu dễ nhớ để phản ánh hiện thực cuộc sống và thái độ nhân dân (vè lịch sử, vè sinh hoạt…).`,
-              `Đồng bào các dân tộc ít người ở vùng miền núi Thừa Thiên Huế (Tà Ôi / Pa Cô, Cơ Tu tại A Lưới, Nam Đông) có kho tàng truyện cổ, dân ca, tục ngữ gắn với nhà Gươl, lễ hội và núi rừng Trường Sơn.`
-            ]},
-            { title: `Hò Huế & Ca dao dân gian`, items: [
-              `Gồm Hò Mái Nhì, Hò Mái Đẩy, Hò Giã Gạo, Hò Đưa Linh… gắn với lao động và đời sống sông nước.`,
-              `Ngôn ngữ giàu phương ngữ Huế ("mô, tê, răng, rứa"), thâm thúy, hóm hỉnh và tinh tế.`
-            ]}
-          ],
-          table: [
-            [`Bài 1 • Giai thoại dân gian`, `Giao thoa văn học viết & dân gian; chơi chữ`, `"Hai anh hề Tả quân Lê Văn Duyệt", hò & hát bội`],
-            [`Bài 2 • Vè dân gian Huế`, `Ngôn từ giản dị, dễ nhớ, dễ truyền miệng`, `Phản ánh vè lịch sử, vè sinh hoạt & đời sống`],
-            [`Bài 2 • Văn học dân tộc ít người`, `Tà Ôi (Pa Cô), Cơ Tu ở A Lưới & Nam Đông`, `Truyện cổ, dân ca gắn với lễ hội & núi rừng`],
-            [`Hò Huế`, `Điệu Mái Nhì, Mái Đẩy, nhịp chèo & lao động`, `Gửi gắm tình quê và tâm hồn sâu lắng của người Huế`]
-          ]
-        },
-        questions: [
-          { q: `Điệu hò nào của Thừa Thiên Huế nổi tiếng với giai điệu trầm buồn, man mác, gắn liền với nhịp chèo thuyền trên sông Hương?`, opts: [`Hò Mái Nhì`, `Hò Kéo Pháo`, `Hò Sông Mã`, `Hò Khoan Lệ Thuỷ`], ans: 0, cap: `Thuyền rồng và điệu Hò Mái Nhì trên sông Hương`, exp: `Hò Mái Nhì là điệu hò tiêu biểu nhất của Huế, giàu chất trữ tình, luyến láy sâu lắng.` },
-          { q: `Theo Tài liệu GDĐP lớp 10, giai thoại dân gian đánh dấu sự giao thoa giữa những bộ phận văn học nào?`, opts: [`Văn học viết và văn học dân gian`, `Văn học cổ đại và văn học phương Tây`, `Văn học thiếu nhi và kịch hiện đại`, `Văn học dịch và thơ mới`], ans: 0, cap: `Giai thoại — sự giao thoa văn học viết và dân gian`, exp: `Giai thoại là thể loại tự sự đánh dấu sự giao thoa độc đáo giữa văn học viết và văn học dân gian.` },
-          { q: `Trong giai thoại "Hai anh hề Tả quân Lê Văn Duyệt", yếu tố gây cười cốt lõi được tạo nên bằng thủ pháp nào?`, opts: [`Lối chơi chữ thông minh ("con thằng lằng" vừa cái vừa đực)`, `Phóng đại ngoại hình kỳ dị`, `Ngôn ngữ nước ngoài`, `Lặp lại hành động vô nghĩa`], ans: 0, cap: `Tiếng cười chơi chữ hóm hỉnh trong giai thoại Huế`, exp: `Anh hề dùng lối chơi chữ thông minh ("con" – "thằng" trong "con thằng lằng") để giải câu đố và cởi nút kịch tính.` },
-          { q: `Hai nhân vật hề trong giai thoại "Hai anh hề Tả quân Lê Văn Duyệt" giữ vai trò gì trong vở tuồng?`, opts: [`Tạo kịch tính, điểm thắt nút rồi "cởi nút" bằng tiếng cười dí dỏm`, `Chỉ đứng hát mở màn không tham gia cốt truyện`, `Đóng vai vua quan nghiêm nghị`, `Giới thiệu tên tác giả cuối vở`], ans: 0, cap: `Nghệ thuật tạo nút và cởi nút trong giai thoại`, exp: `Hai nhân vật hề tạo điểm thắt nút và khi tiếng cười bật ra thì câu chuyện được "cởi nút".` },
-          { q: `Đặc điểm nổi bật về ngôn từ và chức năng của vè dân gian Thừa Thiên Huế là gì?`, opts: [`Ngôn từ giản dị, phản ánh hiện thực và thái độ người dân về sự kiện, hiện tượng`, `Ngôn từ bác học, dùng nhiều điển cố Hán học`, `Viết theo thể thơ đường luật thất ngôn bát cú`, `Chỉ dùng để tế lễ trong cung đình`], ans: 0, cap: `Vè Huế — lời tự sự mộc mạc của đời sống`, exp: `Vè dùng ngôn từ giản dị, dễ nhớ để phản ánh hiện thực cuộc sống và thái độ của nhân dân.` },
-          { q: `Các dân tộc ít người sinh sống lâu đời ở vùng miền núi Thừa Thiên Huế chủ yếu gồm những dân tộc nào?`, opts: [`Tà Ôi (Pa Cô), Cơ Tu`, `Tày, Nùng, Thái`, `Khmer, Chăm, Hoa`, `Mông, Dao, Hà Nhì`], ans: 0, cap: `Văn hóa các dân tộc ít người vùng núi Huế`, exp: `Cộng đồng dân tộc ít người tiêu biểu ở Thừa Thiên Huế là Tà Ôi (Pa Cô) và Cơ Tu.` },
-          { q: `Hai huyện miền núi tập trung nhiều di sản văn học dân gian các dân tộc ít người ở Thừa Thiên Huế là nơi nào?`, opts: [`A Lưới và Nam Đông`, `Quảng Điền và Phú Vang`, `Phong Điền và Hương Trà`, `Phú Lộc và Thuận An`], ans: 0, cap: `A Lưới và Nam Đông — không gian văn hóa Trường Sơn`, exp: `A Lưới và Nam Đông là địa bàn cư trú chính của đồng bào dân tộc ít người trong tỉnh.` },
-          { q: `Trong hệ thống vè dân gian Thừa Thiên Huế, các nhóm vè tiêu biểu thường gặp là gì?`, opts: [`Vè lịch sử và vè sinh hoạt`, `Vè khoa học viễn tưởng`, `Vè hành chính pháp luật`, `Vè dịch thuật nước ngoài`], ans: 0, cap: `Vè lịch sử và vè sinh hoạt xứ Huế`, exp: `Vè lịch sử (ghi lại biến cố lịch sử) và vè sinh hoạt (phản ánh đời sống thường nhật) là hai nhóm tiêu biểu.` },
-          { q: `Giai thoại dân gian Thừa Thiên Huế thường gắn với những loại hình nghệ thuật đặc sắc nào ở đất kinh kỳ?`, opts: [`Hò và hát bội (tuồng)`, `Chèo và múa rối nước`, `Cải lương Nam Bộ`, `Dân ca quan họ`], ans: 0, cap: `Giai thoại gắn với hò và hát bội kinh kỳ`, exp: `Giai thoại Huế ghi lại nhiều câu chuyện sinh động về hò, hát bội và nhân vật tài hoa.` },
-          { q: `Hoạt động nào giúp bảo tồn hiệu quả vè, giai thoại và văn học dân gian các dân tộc ít người tại địa phương?`, opts: [`Sưu tầm, trân trọng, ghi chép/số hoá và giới thiệu trong trường học`, `Cấm truyền miệng các làn điệu cổ`, `Xóa bỏ lễ hội truyền thống`, `Chỉ lưu giữ bằng trí nhớ không ghi chép`], ans: 0, cap: `Giữ gìn và lan tỏa văn học dân gian địa phương`, exp: `Sưu tầm, trân trọng và lan tỏa giúp di sản văn học dân gian các dân tộc ở Huế được gìn giữ bền vững.` }
-        ]
-      },
-      {
-        id: `g10_t3`,
-        grade: 10,
-        field: `Nghệ thuật`,
-        duration: `4 tiết`,
-        title: `Chủ đề 3: Nghệ thuật trang trí thời Nguyễn ở Thừa Thiên Huế`,
-        subtitle: `Hệ màu Ngũ sắc • Hoạ tiết cung đình (Long, Lân, Quy, Phụng, Bát bửu) • Pháp lam & Khảm sành sứ`,
-        artTheme: `imperial_motif`,
-        keywords: [`Ngũ sắc Ngũ hành`, `Hoàng lưu ly`, `Thanh lưu ly`, `Pháp lam Huế`, `Khảm sành sứ`, `Tứ linh`, `Bát bửu`, `Nhất thi nhất hoạ`],
-        summary: {
-          objectives: [
-            `Hiểu được ý nghĩa triết học Ngũ hành đằng sau hệ màu Ngũ sắc cung đình thời Nguyễn.`,
-            `Nhận biết được các đề tài trang trí đặc trưng: Tứ linh, Bát bửu, Tứ thời, chữ Hán cách điệu.`,
-            `Phân tích được kỹ thuật chế tác thủ công tinh xảo: Pháp lam Huế và nghệ thuật khảm sành sứ.`
-          ],
-          corePoints: [
-            { title: `Hệ màu Ngũ sắc thời Nguyễn`, items: [
-              `Gồm 5 màu cơ bản tương ứng Ngũ hành: Vàng (Thổ – Hoàng đế, trung tâm), Đỏ/Son (Hoả – may mắn, quyền uy), Xanh lục (Mộc – sinh sôi), Trắng (Kim – thanh khiết), Đen/Xanh thẫm (Thuỷ – bền vững).`,
-              `Thể hiện rõ trên mái ngói hoàng lưu ly, thanh lưu ly, trang phục cung đình và đồ pháp lam.`
-            ]},
-            { title: `Hoạ tiết trang trí cung đình`, items: [
-              `Tứ linh (Long, Lân, Quy, Phụng) biểu trưng cho quyền uy, điềm lành và sự trường tồn; hoạ tiết rồng 5 móng dành riêng cho Hoàng đế.`,
-              `Bát bửu (tám vật quý), Tứ quý (Mai – Lan – Cúc – Trúc) và hoạ tiết chữ "Thọ", "Vạn", "Hỷ" trang trí trên bình phong, cổ lâu, hoành phi.`
-            ]},
-            { title: `Pháp lam & Khảm sành sứ`, items: [
-              `Pháp lam Huế là nghệ thuật tráng men nhiều màu lên cốt đồng, rực rỡ và bền màu trước khí hậu khắc nghiệt, phát triển mạnh thời Minh Mạng – Thiệu Trị.`,
-              `Khảm sành sứ (ghép mảnh sành, sứ, thuỷ tinh màu) đạt đỉnh cao ở Lăng Khải Định, chùa Từ Hiếu, cung An Định.`
-            ]}
-          ],
-          table: [
-            [`Màu Vàng (Hoàng lưu ly)`, `Hành Thổ`, `Biểu tượng tối cao của Hoàng đế (Điện Thái Hoà)`],
-            [`Màu Xanh (Thanh lưu ly)`, `Hành Mộc / Thuỷ`, `Dành cho cung điện hoàng hậu, thái hậu, quan lại`],
-            [`Pháp lam Huế`, `Men màu nung trên cốt đồng`, `Trang trí bờ nóc, cổ lâu, đồ tự khí cung đình`],
-            [`Khảm sành sứ`, `Mảnh sứ, thuỷ tinh ghép vữa`, `Tạo hình nổi 3D sinh động tại Lăng Khải Định`]
-          ]
-        },
-        questions: [
-          { q: `Trong hệ màu Ngũ sắc cung đình thời Nguyễn, màu Vàng ứng với hành nào và tượng trưng cho ai?`, opts: [`Hành Mộc – Quan văn`, `Hành Thổ – Hoàng đế ở vị trí trung tâm`, `Hành Thuỷ – Nhân dân`, `Hành Kim – Tướng lĩnh`], ans: 1, cap: `Mái ngói Hoàng lưu ly Điện Thái Hoà`, exp: `Theo Ngũ hành, Thổ ở trung ương màu vàng; vì vậy mái ngói Hoàng lưu ly và long bào của Hoàng đế đều dùng sắc vàng.` },
-          { q: `Kỹ thuật trang trí nào sử dụng men nhiều màu nung ở nhiệt độ cao trên cốt kim loại (thường là đồng) rất nổi tiếng thời Nguyễn?`, opts: [`Sơn mài`, `Pháp lam Huế`, `Khảm trai`, `Đúc đồng truyền thống`], ans: 1, cap: `Nghệ thuật Pháp lam rực rỡ trên kiến trúc Huế`, exp: `Pháp lam Huế xuất hiện từ thời Minh Mạng (1827), vừa rực rỡ sắc màu vừa chống chọi tốt với nắng mưa miền Trung.` },
-          { q: `Công trình lăng tẩm nào của triều Nguyễn được đánh giá là đỉnh cao của nghệ thuật khảm sành sứ và thuỷ tinh màu?`, opts: [`Lăng Gia Long`, `Lăng Minh Mạng`, `Lăng Khải Định (Ứng Lăng)`, `Lăng Tự Đức`], ans: 2, cap: `Hoạ tiết khảm sành sứ tinh xảo tại Lăng Khải Định`, exp: `Bên trong cung Thiên Định (Lăng Khải Định), toàn bộ tường và cột được khảm sành sứ, thuỷ tinh tạo nên bức tranh nổi lộng lẫy.` },
-          { q: `Hoạ tiết rồng năm móng (Ngũ trảo) trong mỹ thuật cung đình Huế dành riêng cho đối tượng nào?`, opts: [`Hoàng đế`, `Các vị quan tam phẩm`, `Thương nhân giàu có`, `Võ tướng biên ải`], ans: 0, cap: `Hình tượng Rồng thời Nguyễn đầy uy nghi`, exp: `Triều Nguyễn quy định nghiêm ngặt: rồng 5 móng chỉ dùng cho Hoàng đế; hoàng tử, thân vương chỉ được dùng rồng 4 móng hoặc giao long.` },
-          { q: `Bộ đề tài "Tứ thời" (Tứ quý) thường thấy trên bình phong và cửa gỗ cung đình Huế gồm bốn loài cây nào?`, opts: [`Tùng – Cúc – Trúc – Mai (hoặc Mai – Lan – Cúc – Trúc)`, `Sen – Súng – Dừa – Cau`, `Đa – Đề – Si – Sanh`, `Cam – Quýt – Bưởi – Thanh trà`], ans: 0, cap: `Hoạ tiết Tứ quý chạm khắc tinh xảo`, exp: `Mai – Lan – Cúc – Trúc (hoặc Tùng – Cúc – Trúc – Mai) tượng trưng cho bốn mùa xuân hạ thu đông và khí tiết quân tử.` },
-          { q: `Trong Ngũ sắc thời Nguyễn, màu Đỏ (Sắc son) đại diện cho hành nào?`, opts: [`Hành Hoả`, `Hành Thuỷ`, `Hành Kim`, `Hành Mộc`], ans: 0, cap: `Sắc son thắm trên cột gỗ lim cung điện`, exp: `Hành Hoả ứng với màu đỏ (son), mang ý nghĩa sinh khí, cát tường và sự uy nghiêm của chốn cung đình.` },
-          { q: `Trang trí kiến trúc theo lối "Nhất thi nhất hoạ" trên các liên ba gỗ thời Nguyễn có nghĩa là gì?`, opts: [`Một ô trang trí viết thơ, một ô chạm khắc/vẽ tranh xen kẽ`, `Chỉ dùng một màu duy nhất`, `Mỗi năm vẽ một bức tranh`, `Không chạm khắc chữ Hán`], ans: 0, cap: `Bố cục Nhất thi nhất hoạ trên cổ lâu cung đình`, exp: `"Nhất thi nhất hoạ" là nét độc đáo của kiến trúc gỗ Huế: mỗi ô thơ chữ Hán đặt cạnh một ô chạm vẽ điển tích hoặc phong cảnh.` },
-          { q: `Con vật nào KHÔNG nằm trong nhóm Tứ linh truyền thống thường trang trí trên mái đình, cung điện Huế?`, opts: [`Long (Rồng)`, `Lân (Kỳ lân)`, `Phụng (Phượng hoàng)`, `Hổ (Cọp)`], ans: 3, cap: `Đề tài Tứ linh Long – Lân – Quy – Phụng`, exp: `Tứ linh gồm Long, Lân, Quy, Phụng. Hổ thường xuất hiện trên bình phong (hình tượng Long Hổ hội) chứ không thuộc Tứ linh.` },
-          { q: `Mái ngói Thanh lưu ly (màu xanh ngọc) thường được lợp cho các công trình nào trong Hoàng thành Huế?`, opts: [`Cung Diên Thọ, Cung Trường Sanh và một số phủ đệ`, `Các kho lương thực ngoài thành`, `Chòi canh ngoại ô`, `Nhà dân gian vùng đầm phá`], ans: 0, cap: `Mái ngói Thanh lưu ly xanh biếc`, exp: `Trong khi Điện Thái Hoà dùng ngói Hoàng lưu ly (vàng), thì cung của Thái hậu (Diên Thọ, Trường Sanh) dùng ngói Thanh lưu ly.` },
-          { q: `Việc phục dựng thành công kỹ thuật Pháp lam Huế trong những thập niên gần đây có ý nghĩa gì?`, opts: [`Giúp trùng tu nguyên bản di sản Cố đô và phát triển sản phẩm mỹ nghệ Huế`, `Chỉ để trưng bày ở nước ngoài`, `Thay thế toàn bộ nghề gốm`, `Giảm tuổi thọ của di tích`], ans: 0, cap: `Hồi sinh nghề Pháp lam phục vụ bảo tồn di sản`, exp: `Phục hồi kỹ thuật Pháp lam giúp thay thế chính xác các chi tiết hư hỏng tại Ngọ Môn, Điện Thái Hoà và tạo quà lưu niệm văn hoá giá trị.` }
-        ]
-      },
-      {
-        id: `g10_t4`,
-        grade: 10,
-        field: `Địa lí – Kinh tế – Xã hội`,
-        duration: `5 tiết`,
-        title: `Chủ đề 4: Nguồn lực phát triển kinh tế – xã hội tỉnh Thừa Thiên Huế`,
-        subtitle: `Vị trí địa lí chiến lược • Tài nguyên tự nhiên & nhân văn • Lao động qua đào tạo & Chuyển đổi số (Hue-S)`,
-        artTheme: `hue_digital`,
-        keywords: [`Nguồn lực kinh tế`, `Lao động từ 15 tuổi`, `Mốc 2012 – 2016 – 2020`, `Tam Giang – Cầu Hai`, `Cảng Chân Mây`, `Sân bay Phú Bài`, `Hue-S`],
-        summary: {
-          objectives: [
-            `Phân tích được các nguồn lực tự nhiên (vị trí, địa hình, biển – đầm phá Tam Giang – Cầu Hai, rừng) và nguồn lực kinh tế – xã hội của tỉnh.`,
-            `Nhận diện xu hướng nâng cao tỉ lệ lao động từ 15 tuổi trở lên qua đào tạo (các mốc 2012, 2016, 2020) và vai trò của trung tâm giáo dục – y tế chuyên sâu.`,
-            `Đánh giá được lợi ích của chuyển đổi số và dịch vụ công trực tuyến (ứng dụng Hue-S) đối với đời sống người dân.`
-          ],
-          corePoints: [
-            { title: `Nguồn lực Tự nhiên & Hạ tầng`, items: [
-              `Nằm trên trục Bắc – Nam và hành lang kinh tế Đông – Tây, có cảng biển nước sâu Chân Mây, sân bay quốc tế Phú Bài.`,
-              `Hệ đầm phá Tam Giang – Cầu Hai rộng khoảng 22.000 ha — hệ đầm phá lớn nhất Đông Nam Á, giàu thuỷ sản và cảnh quan sinh thái.`,
-              `Đường bờ biển dài ~128 km với vịnh Lăng Cô, Thuận An, Cảnh Dương và tài nguyên du lịch văn hóa – sinh thái đặc thù.`
-            ]},
-            { title: `Nguồn lực Con người & Giáo dục – Y tế`, items: [
-              `Tỉ lệ lao động từ 15 tuổi trở lên đã qua đào tạo tại Thừa Thiên Huế có xu hướng tăng qua các mốc 2012, 2016, 2020, nâng cao năng suất và khả năng tiếp thu công nghệ mới.`,
-              `Là trung tâm giáo dục – đào tạo, y tế chuyên sâu (Đại học Huế, Bệnh viện Trung ương Huế) và di sản UNESCO lớn của miền Trung.`
-            ]},
-            { title: `Tiên phong Chuyển đổi số (Hue-S)`, items: [
-              `Thừa Thiên Huế là địa phương dẫn đầu cả nước về chính quyền điện tử và đô thị thông minh.`,
-              `Siêu ứng dụng Hue-S tích hợp phản ánh hiện trường, dịch vụ công trực tuyến, cảnh báo thiên tai, thanh toán không tiền mặt và tiện ích số.`
-            ]}
-          ],
-          table: [
-            [`Đầm phá Tam Giang – Cầu Hai`, `~22.000 ha (lớn nhất ĐNÁ)`, `Nuôi trồng thuỷ sản, du lịch sinh thái`],
-            [`Cảng Chân Mây & SB Phú Bài`, `Hạ tầng cửa ngõ biển & hàng không`, `Động lực logistics, kết nối kinh tế`],
-            [`Lao động qua đào tạo (15+)`, `Xu hướng tăng qua 2012, 2016, 2020`, `Nâng cao chất lượng nguồn nhân lực`],
-            [`Nền tảng số Hue-S`, `Chính quyền số & đô thị thông minh`, `Phản ánh hiện trường, dịch vụ công 24/7`]
-          ]
-        },
-        questions: [
-          { q: `Hệ đầm phá nào ở Thừa Thiên Huế được công nhận là hệ đầm phá nước lợ lớn nhất Đông Nam Á?`, opts: [`Đầm Thị Nại`, `Hệ đầm phá Tam Giang – Cầu Hai`, `Đầm Ô Loan`, `Đầm Nại`], ans: 1, cap: `Hệ đầm phá Tam Giang – Cầu Hai mênh mông`, exp: `Với diện tích mặt nước khoảng 22.000 ha trải dài ven biển, Tam Giang – Cầu Hai là hệ đầm phá lớn nhất Đông Nam Á.` },
-          { q: `Cảng biển nước sâu chiến lược nào của Thừa Thiên Huế nằm gần vịnh Lăng Cô, giữ vai trò động lực logistics quan trọng?`, opts: [`Cảng Thuận An`, `Cảng Chân Mây`, `Cảng Tư Hiền`, `Cảng Bao Vinh`], ans: 1, cap: `Cảng nước sâu Chân Mây trên hành lang Đông – Tây`, exp: `Cảng Chân Mây (huyện Phú Lộc) là cảng biển nước sâu chiến lược của tỉnh Thừa Thiên Huế.` },
-          { q: `Ứng dụng di động dùng chung nào được tỉnh Thừa Thiên Huế phát triển để hỗ trợ người dân sử dụng dịch vụ công trực tuyến và phản ánh hiện trường?`, opts: [`Hue-S`, `Hue-Pay`, `Hue-Map`, `Hue-Edu`], ans: 0, cap: `Hue-S — Siêu ứng dụng đô thị thông minh xứ Huế`, exp: `Hue-S là ứng dụng đô thị thông minh tiêu biểu, kết nối chính quyền với người dân qua phản ánh hiện trường và dịch vụ công.` },
-          { q: `Biểu đồ lao động trong Tài liệu GDĐP lớp 10 thống kê lao động ở độ tuổi nào và qua các mốc năm nào?`, opts: [`Từ 15 tuổi trở lên; các mốc 2012, 2016, 2020`, `Từ 6 đến 10 tuổi; các mốc 1990, 1995, 2000`, `Chỉ trên 60 tuổi; các mốc 2001, 2003, 2005`, `Dưới 12 tuổi; các mốc 2023, 2025, 2027`], ans: 0, cap: `Xu hướng tăng tỉ lệ lao động qua đào tạo (15+)`, exp: `Biểu đồ thống kê lao động từ 15 tuổi trở lên đã qua đào tạo tại Thừa Thiên Huế qua các mốc 2012, 2016 và 2020.` },
-          { q: `Hai trụ cột giúp Thừa Thiên Huế trở thành trung tâm giáo dục – đào tạo và y tế chuyên sâu của khu vực miền Trung là gì?`, opts: [`Đại học Huế và Bệnh viện Trung ương Huế`, `Khu công nghiệp Phong Điền và cảng Thuận An`, `VQG Bạch Mã và đèo Hải Vân`, `Chợ Đông Ba và phố cổ Bao Vinh`], ans: 0, cap: `Trung tâm tri thức & y tế chuyên sâu miền Trung`, exp: `Đại học Huế và Bệnh viện Trung ương Huế cung cấp nguồn nhân lực và dịch vụ y tế chuyên sâu hàng đầu.` },
-          { q: `Vịnh biển nào ở huyện Phú Lộc (Thừa Thiên Huế) được công nhận là thành viên Câu lạc bộ các vịnh đẹp nhất thế giới?`, opts: [`Vịnh Lăng Cô`, `Vịnh Thuận An`, `Vịnh Cảnh Dương`, `Vịnh Vinh Thanh`], ans: 0, cap: `Vịnh Lăng Cô xanh biếc dưới chân đèo Hải Vân`, exp: `Vịnh Lăng Cô là tài nguyên du lịch biển nổi tiếng của huyện Phú Lộc, Thừa Thiên Huế.` },
-          { q: `Vì sao tỉ lệ lao động qua đào tạo là chỉ số quan trọng phản ánh nguồn lực con người?`, opts: [`Thể hiện trình độ tay nghề, năng suất và khả năng tiếp thu công nghệ mới`, `Chỉ phản ánh chiều cao trung bình`, `Không liên quan đến thu nhập người dân`, `Chỉ dùng để đếm dân số học sinh tiểu học`], ans: 0, cap: `Nâng cao chất lượng nguồn nhân lực địa phương`, exp: `Lao động qua đào tạo góp phần nâng cao năng suất lao động và năng lực thích ứng với công nghệ mới.` },
-          { q: `Sân bay nào phục vụ kết nối hàng không của tỉnh Thừa Thiên Huế?`, opts: [`Sân bay Quốc tế Phú Bài`, `Sân bay Chu Lai`, `Sân bay Đồng Hới`, `Sân bay Phù Cát`], ans: 0, cap: `Cảng hàng không quốc tế Phú Bài`, exp: `Sân bay Phú Bài (thị xã Hương Thủy) kết nối hàng không thuận lợi cho du lịch và phát triển kinh tế – xã hội.` },
-          { q: `Dịch vụ công trực tuyến trên nền tảng số của Thừa Thiên Huế mang lại lợi ích trực tiếp nào cho người dân?`, opts: [`Tiết kiệm thời gian, chi phí đi lại và minh bạch hoá thủ tục hành chính`, `Tăng số lần phải nộp hồ sơ giấy`, `Hạn chế tiếp cận thông tin công khai`, `Chỉ dùng được trong giờ hành chính tại trụ sở`], ans: 0, cap: `Chính quyền số phục vụ người dân thuận tiện`, exp: `Người dân nộp hồ sơ, theo dõi tiến độ trực tuyến nhanh chóng, tiết kiệm chi phí và thời gian.` },
-          { q: `Nguồn lực nào là thế mạnh nổi bật thúc đẩy kinh tế du lịch – dịch vụ đặc thù của Thừa Thiên Huế?`, opts: [`Tài nguyên di sản văn hóa, danh thắng và đầm phá Tam Giang – Cầu Hai`, `Khai thác dầu khí ngoài khơi quy mô lớn`, `Công nghiệp luyện kim nặng`, `Sản xuất ô tô truyền thống`], ans: 0, cap: `Lợi thế di sản văn hóa và cảnh quan sinh thái`, exp: `Di sản văn hóa và sinh thái đầm phá – biển – núi tạo nên sức hút du lịch đặc thù cho Thừa Thiên Huế.` }
-        ]
-      },
-      {
-        id: `g10_t5`,
-        grade: 10,
-        field: `Hướng nghiệp địa phương`,
-        duration: `4 tiết`,
-        title: `Chủ đề 5: Nhu cầu & sự dịch chuyển nghề nghiệp ở Thừa Thiên Huế dưới tác động CMCN 4.0`,
-        subtitle: `Tác động của công nghệ số (AI, Big Data, IoT) • Cơ cấu lao động mới • Định hướng kỹ năng cho học sinh THPT`,
-        artTheme: `career_40`,
-        keywords: [`CMCN 4.0`, `Dịch chuyển nghề nghiệp`, `Công nghệ số`, `Du lịch thông minh`, `Kỹ năng mềm & Ngoại ngữ`],
-        summary: {
-          objectives: [
-            `Nhận biết được những nét khái quát của Cách mạng công nghiệp lần thứ tư (CMCN 4.0) và tác động tới thị trường lao động Huế.`,
-            `Phân tích được xu hướng dịch chuyển nghề nghiệp sang các ngành công nghệ thông tin, du lịch thông minh, dịch vụ chất lượng cao và kỹ năng chuyên môn cao.`,
-            `Xác định được thái độ và bộ kỹ năng cốt lõi học sinh Huế cần chuẩn bị để thích ứng và lập nghiệp.`
-          ],
-          corePoints: [
-            { title: `Xu hướng dịch chuyển cơ cấu nghề nghiệp`, items: [
-              `Dưới tác động của CMCN 4.0, nhu cầu nghề nghiệp ở Thừa Thiên Huế dịch chuyển theo hướng tăng nhân lực công nghệ số, dịch vụ thông minh và kỹ năng chuyên môn cao.`,
-              `Giảm dần lao động thủ công giản đơn, lặp đi lặp lại; tăng cơ hội việc làm trong phần mềm, du lịch di sản số, y tế và nông nghiệp công nghệ cao.`
-            ]},
-            { title: `Ngành nghề mũi nhọn gắn với thế mạnh Huế`, items: [
-              `Công nghệ thông tin, phát triển ứng dụng, đô thị thông minh (Hue-S) và thiết kế số.`,
-              `Du lịch văn hoá – di sản kết hợp truyền thông số, thuyết minh số và trải nghiệm hiện đại.`,
-              `Y tế chuyên sâu, dược liệu bản địa và kinh doanh số đặc sản địa phương.`
-            ]},
-            { title: `Chuẩn bị của học sinh THPT Huế`, items: [
-              `Chủ động học công nghệ thông tin, ngoại ngữ, kỹ năng mềm, tư duy sáng tạo và định hướng nghề sớm.`,
-              `Gắn kết tri thức hiện đại với ý thức phấn đấu học tập để góp phần xây dựng quê hương giàu đẹp.`
-            ]}
-          ],
-          table: [
-            [`Công nghệ thông tin & Số hóa`, `Lập trình, ứng dụng số, đô thị thông minh`, `Nhu cầu cao về kỹ năng số & ngoại ngữ`],
-            [`Du lịch thông minh & Di sản`, `Truyền thông số, thuyết minh & dịch vụ du lịch`, `Khai thác thế mạnh di sản văn hóa Huế`],
-            [`Kỹ năng của học sinh THPT`, `Tin học, ngoại ngữ, kỹ năng mềm, tự học`, `Chủ động thích ứng sự biến đổi nghề nghiệp`]
-          ]
-        },
-        questions: [
-          { q: `Công nghệ cốt lõi nào KHÔNG thuộc nhóm trụ cột đặc trưng của Cách mạng công nghiệp lần thứ tư (CMCN 4.0)?`, opts: [`Trí tuệ nhân tạo (AI) và Internet vạn vật (IoT)`, `Dữ liệu lớn (Big Data) và Điện toán đám mây`, `Máy hơi nước chạy bằng than đá thế kỷ XVIII`, `Công nghệ thực tế ảo (VR/AR)`], ans: 2, cap: `Bức tranh công nghệ CMCN 4.0 tại Huế`, exp: `Máy hơi nước là biểu tượng của CMCN lần thứ nhất; CMCN 4.0 gắn với công nghệ số, AI, IoT, dữ liệu lớn và kết nối thông minh.` },
-          { q: `Dưới tác động của CMCN 4.0, nhu cầu nghề nghiệp ở Thừa Thiên Huế dịch chuyển theo hướng nào?`, opts: [`Tăng nhu cầu nhân lực công nghệ số, dịch vụ thông minh và kỹ năng chuyên môn cao`, `Quay lại hoàn toàn lao động thủ công giản đơn`, `Giảm nhu cầu học tập suốt đời`, `Loại bỏ hoàn toàn ngành du lịch`], ans: 0, cap: `Dịch chuyển nghề nghiệp hướng tới công nghệ và dịch vụ thông minh`, exp: `CMCN 4.0 thúc đẩy chuyển dịch sang công nghệ số, dịch vụ thông minh và các nghề đòi hỏi chuyên môn, kỹ năng cao.` },
-          { q: `Yếu tố nào giúp học sinh THPT Huế chuẩn bị tốt cho sự dịch chuyển nghề nghiệp thời 4.0?`, opts: [`Chủ động học công nghệ thông tin, ngoại ngữ, kỹ năng mềm và định hướng nghề sớm`, `Chỉ học thuộc lòng lý thuyết, ngại thực hành`, `Tránh tiếp cận công nghệ mới`, `Chọn nghề chỉ theo phong trào nhất thời`], ans: 0, cap: `Chủ động trang bị kỹ năng số và ngoại ngữ`, exp: `Chủ động học tin học, ngoại ngữ, kỹ năng mềm và định hướng nghề sớm giúp học sinh thích ứng linh hoạt.` },
-          { q: `Sự kết hợp giữa "Di sản Huế" và "Công nghệ 4.0" mở ra cơ hội nghề nghiệp mới nào?`, opts: [`Thiết kế trải nghiệm số/thực tế ảo, truyền thông số di sản và du lịch thông minh`, `Phá bỏ di tích để xây chung cư`, `Cấm khách du lịch chụp ảnh`, `Ngừng quảng bá văn hoá trên mạng`], ans: 0, cap: `Du lịch di sản kết hợp công nghệ số`, exp: `Ứng dụng công nghệ số giúp du khách trải nghiệm di sản sinh động và tạo thêm cơ hội việc làm sáng tạo.` },
-          { q: `Mục tiêu chung của việc học chủ đề Kinh tế – Hướng nghiệp trong GDĐP Huế 10 là gì?`, opts: [`Bồi dưỡng ý thức phấn đấu học tập để góp phần xây dựng quê hương giàu đẹp`, `Rời bỏ quê hương không gắn bó địa phương`, `Chỉ tìm hiểu nghề nghiệp của các nước châu Âu`, `Học để đối phó kiểm tra`], ans: 0, cap: `Học tập gắn với trách nhiệm xây dựng quê hương`, exp: `Học tập và định hướng nghề nghiệp gắn với ý thức đóng góp xây dựng Thừa Thiên Huế phát triển.` },
-          { q: `Những công việc lặp đi lặp lại, giản đơn trong thời đại CMCN 4.0 có nguy cơ gì?`, opts: [`Dễ bị tự động hoá thay thế bởi máy móc và phần mềm`, `Luôn có mức lương cao nhất`, `Không bao giờ thay đổi`, `Không cần kỹ năng mới`], ans: 0, cap: `Tự động hoá và yêu cầu nâng cao kỹ năng`, exp: `Công việc giản đơn dễ bị tự động hóa thay thế, đòi hỏi người lao động nâng cao kỹ năng và tư duy sáng tạo.` },
-          { q: `Kỹ năng mềm nào hỗ trợ học sinh làm việc hiệu quả trong môi trường hiện đại?`, opts: [`Giao tiếp, làm việc nhóm, giải quyết vấn đề và tư duy phản biện`, `Ngại trao đổi và khép kín`, `Chỉ làm việc một mình`, `Không lắng nghe ý kiến người khác`], ans: 0, cap: `Bộ kỹ năng mềm cần thiết cho học sinh`, exp: `Kỹ năng mềm giúp học sinh hợp tác hiệu quả, thích ứng nhanh và trình bày ý tưởng rõ ràng.` },
-          { q: `Lĩnh vực nào giúp các làng nghề truyền thống Huế tiếp cận thị trường rộng hơn trong thời 4.0?`, opts: [`Thương mại điện tử, quảng bá trực tuyến và thiết kế sản phẩm phù hợp thị hiếu`, `Ngừng bán hàng cho khách du lịch`, `Giấu kín quy trình sản xuất`, `Không giới thiệu sản phẩm`], ans: 0, cap: `Đưa đặc sản và làng nghề Huế lên không gian số`, exp: `Thương mại điện tử và truyền thông số giúp đặc sản, làng nghề Huế tiếp cận khách hàng rộng rãi hơn.` },
-          { q: `Thái độ học tập đúng đắn nhất của học sinh lớp 10 trước sự biến đổi
+    const topicsContainer = document.getElementById("topicsContainer");
+    const searchInput = document.getElementById("searchInput");
+    const emptyState = document.getElementById("emptyState");
+    const expandAllBtn = document.getElementById("expandAllBtn");
+    const collapseAllBtn = document.getElementById("collapseAllBtn");
+
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function renderTopics(filterText = "") {
+      const query = normalizeText(filterText.trim());
+      topicsContainer.innerHTML = "";
+      let visibleCount = 0;
+
+      CURRICULUM_DATA.forEach((topic, idx) => {
+        const topicMatches = normalizeText(topic.title).includes(query);
+        const filteredLessons = topic.lessons.filter(
+          (lesson) =>
+            !query ||
+            topicMatches ||
+            normalizeText(lesson.name).includes(query) ||
+            normalizeText(lesson.summary).includes(query)
+        );
+
+        if (query && filteredLessons.length === 0) {
+          return;
+        }
+
+        visibleCount += 1;
+        const lessonsToShow = query && !topicMatches ? filteredLessons : topic.lessons;
+
+        const card = document.createElement("article");
+        card.className = idx === 0 || query ? "topic-card open" : "topic-card";
+
+        const headerBtn = document.createElement("button");
+        headerBtn.type = "button";
+        headerBtn.className = "topic-header";
+        headerBtn.setAttribute("aria-expanded", card.classList.contains("open"));
+        headerBtn.innerHTML = `
+          <div class="topic-title-wrap">
+            <span class="topic-num">${topic.number}</span>
+            <h2 class="topic-title">${topic.title}</h2>
+          </div>
+          <div class="topic-meta">
+            <span class="pill">${topic.lessons.length} bài học</span>
+            <span class="chevron">▾</span>
+          </div>
+        `;
+
+        headerBtn.addEventListener("click", () => {
+          card.classList.toggle("open");
+          headerBtn.setAttribute("aria-expanded", card.classList.contains("open"));
+        });
+
+        const bodyDiv = document.createElement("div");
+        bodyDiv.className = "topic-body";
+
+        const ul = document.createElement("ul");
+        ul.className = "lesson-list";
+
+        lessonsToShow.forEach((lesson) => {
+          const li = document.createElement("li");
+          li.className = "lesson-item";
+          li.innerHTML = `
+            <span class="lesson-name">${lesson.name}</span>
+            <p class="lesson-desc">${lesson.summary}</p>
+          `;
+          ul.appendChild(li);
+        });
+
+        bodyDiv.appendChild(ul);
+        card.appendChild(headerBtn);
+        card.appendChild(bodyDiv);
+        topicsContainer.appendChild(card);
+      });
+
+      emptyState.style.display = visibleCount === 0 ? "block" : "none";
+    }
+
+    searchInput.addEventListener("input", (e) => {
+      renderTopics(e.target.value);
+    });
+
+    expandAllBtn.addEventListener("click", () => {
+      document.querySelectorAll(".topic-card").forEach((card) => {
+        card.classList.add("open");
+        const btn = card.querySelector(".topic-header");
+        if (btn) btn.setAttribute("aria-expanded", "true");
+      });
+    });
+
+    collapseAllBtn.addEventListener("click", () => {
+      document.querySelectorAll(".topic-card").forEach((card) => {
+        card.classList.remove("open");
+        const btn = card.querySelector(".topic-header");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    renderTopics();
+  </script>
+</body>
+</html>
